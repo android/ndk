@@ -104,9 +104,10 @@ body:
       label: Host OS
       multiple: true
       options:
-        - Linux
-        - Mac
-        - Windows
+        - Linux (x86_64)
+        - Linux (arm64)
+        - macOS (arm64/x86_64)
+        - Windows (x86_64)
   - type: input
     validations:
       required: true
